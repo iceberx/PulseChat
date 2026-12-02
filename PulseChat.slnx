@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PulseChat.Api/PulseChat.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PulseChat.Tests/PulseChat.Tests.csproj" />
+  </Folder>
+</Solution>
