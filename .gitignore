@@ -43,6 +43,12 @@ ScaffoldingReadMe.txt
 ~$*
 *~
 CodeCoverage/
+.DS_Store
+.git
+.vs
+.vscode
+.idea
+.DS_Store
 
 # MSBuild Binary and Structured Log
 *.binlog
@@ -55,3 +61,4 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
